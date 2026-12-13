@@ -98,7 +98,6 @@
 
 
 <hr>
-
 <h2>🏆 Featured Projects</h2>
 
 <table width="100%">
@@ -108,30 +107,35 @@
     <th align="left">Highlights</th>
   </tr>
   <tr>
-    <td><b>"Books And Articles" Publishing Platform</b></td>
-    <td align="center"><code>Django</code> • <code>React js</code></td>
-    <td >A comprehensive digital publishing platform engineered for authors and readers to seamlessly share, manage, and explore books and articles.
-Powered by a robust 3NF database architecture, featuring advanced user authentication, interactive content reviews, and a secure financial earnings tracking system.</td>
+    <td>
+      <b><a href="https://github.com/ayham-475/Ghyar">🚗 Ghyar (غِـيَـار) Marketplace</a></b><br>
+      <sub><a href="https://ghyar-cgsg.vercel.app/">🌐 Live Demo</a></sub>
+    </td>
+    <td align="center"><code>Next.js</code> • <code>PostgreSQL</code><br><code>Clean Architecture</code></td>
+    <td>End-to-end B2C & B2B auto parts marketplace featuring exact VIN fitment matching, automated workshop RFQs, split-cart order routing, and an Escrow financial ledger.</td>
   </tr>
   <tr>
-    <td><b>Charity Donation Platform</b></td>
-    <td align="center"><code>React js</code> • <code>Api</code>  • <code>DataBase</code></td>
-    <td>A high-performance humanitarian web platform built with React and Airtable API to streamline access to community support and housing programs.
-Features dynamic impact counters, optimized SEO indexing, and a seamless responsive user experience..</td>
+    <td>
+      <b><a href="https://github.com/ayham-475/Beneficent-Book-and-Article-v2">📚 Books & Articles Platform</a></b>
+    </td>
+    <td align="center"><code>Django</code> • <code>React.js</code><br><code>3NF Database</code></td>
+    <td>Digital publishing platform for authors and readers with normalized database architecture, interactive reviews, and secure author earnings tracking.</td>
   </tr>
   <tr>
-    <td><b>E-commerce</b></td>
-    <td align="center"><code>PHP </code><code>DataBase Oracle </code></td>
-    <td>A robust, feature-rich e-commerce platform engineered with PHP and Oracle Database, enabling users to seamlessly browse products, place bookings and orders, complete purchases, and manage secure accounts. Built for optimal performance, smooth user flows, and enterprise-grade data integrity..</td>
+    <td>
+      <b><a href="https://github.com/ayham-475/alwaleed-charity-ap">🤝 Charity Donation Platform</a></b>
+    </td>
+    <td align="center"><code>React.js</code> • <code>REST API</code></td>
+    <td>High-performance humanitarian web platform streamlining access to community support and housing programs with dynamic impact counters and SEO optimization.</td>
   </tr>
   <tr>
-    <td><b>Warehouse Management </b></td>
-    <td align="center"><code>Pathon Tiknter</code> • <code>Airtable</code></td>
-    <td>A feature-rich multi-warehouse management desktop application built with Python (Tkinter) and a database backend, streamlining inventory, products, staff, customers, and suppliers.</td>
+    <td>
+      <b><a href="https://github.com/ayham-475/SoparMarket-App-desktop-Python">🏭 Warehouse Management App</a></b>
+    </td>
+    <td align="center"><code>Python</code> • <code>Tkinter</code><br><code>Airtable</code></td>
+    <td>Multi-warehouse desktop application streamlining real-time inventory tracking, staff roles, customers, and supplier operations.</td>
   </tr>
 </table>
-
-
 
 <hr>
 
